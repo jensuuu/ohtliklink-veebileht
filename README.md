@@ -41,9 +41,7 @@ Kõik lingid kuvatakse **mitteklikitavalt**, nii et keegi ei satu neile kogemata
 
 Märkasid vigast teavitust või viga rakenduses? Ava [issue](../../issues) või kirjuta: nocapscripts@gmail.com
 
-## Kaasaaitamine
 
-Pull requestid on teretulnud. Suuremate muudatuste puhul ava palun enne issue, et arutada, mida soovid muuta.
 
 ## Litsents
 
